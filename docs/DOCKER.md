@@ -213,7 +213,7 @@ The default `IMAGE_TAG=latest` follows `main` and updates on every `docker compo
 IMAGE_TAG=1.2.3
 ```
 
-Browse available tags at https://github.com/erp-mafia/gnubok/pkgs/container/gnubok. For maximum integrity, pin by digest:
+Browse available tags at https://github.com/hartwigcarlsson/accounted/pkgs/container/accounted. For maximum integrity, pin by digest:
 
 ```env
 IMAGE_TAG=1.2.3@sha256:abcdef...
